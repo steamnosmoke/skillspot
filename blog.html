@@ -39,7 +39,9 @@
   "url": "https://skillspot.ru/",
   "description": "Онлайн-платформа для поиска и записи на кружки, секции и к репетиторам.",
   "areaServed": "Казань",
-  "sameAs": []
+  "sameAs": ["https://t.me/+p8QO5yr2LLE3NTQy","https://m.vk.ru/skillspot"],
+  "telephone": "+79959826937",
+  "email": "makhoninaksu56@mail.ru"
 }
 </script>
 <style>
@@ -613,6 +615,28 @@
   @media (max-width:1180px){ nav.links{ display:none; } .burger{ display:block; } }
   main > section:first-child:not(.hero){ padding-top:64px; }
   .inline-form{ max-width:560px; }
+
+  /* ---- соцсети и контакты ---- */
+  .nav-soc{ display:flex; gap:8px; align-items:center; }
+  .soc-btn{ display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:50%; background:var(--brand-tint); color:var(--brand); border:1px solid var(--line); transition:transform .15s ease, background .15s ease, color .15s ease; }
+  .soc-btn:hover{ background:var(--brand); color:#fff; transform:translateY(-2px); }
+  @media (max-width:420px){ .nav-soc{ display:none; } }
+  .foot-contacts{ margin-top:14px; display:flex; flex-direction:column; gap:6px; font-size:13.5px; }
+  .foot-contacts a{ color:var(--ink); font-weight:600; }
+  .foot-contacts a:hover{ color:var(--brand); }
+  .foot-social{ display:flex; gap:8px; margin-top:14px; }
+  .foot-col .soc-btn{ display:inline-flex; margin:0; padding:0; }
+  .foot-col .foot-contacts a{ margin:0; display:block; }
+  .foot-col .foot-contacts{ gap:4px; }
+  .c-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:8px 0 36px; }
+  @media (max-width:980px){ .c-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:520px){ .c-grid{ grid-template-columns:1fr; } }
+  .c-card{ display:flex; flex-direction:column; gap:6px; padding:20px; border-radius:18px; background:var(--paper-2); border:1px solid var(--line); color:var(--ink); transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .c-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); border-color:var(--brand); }
+  .c-card .c-ico{ width:44px; height:44px; border-radius:14px; background:var(--brand); color:#fff; display:flex; align-items:center; justify-content:center; margin-bottom:6px; }
+  .c-card .c-ico svg{ width:22px; height:22px; }
+  .c-card b{ font-size:16px; }
+  .c-card span{ color:var(--sub); font-size:14px; overflow-wrap:anywhere; }
 </style>
 </head>
 <body>
@@ -636,10 +660,11 @@
       <a href="blog.html" class="on">Блог</a>
       <a href="app.html">Приложение</a>
       <a href="videos.html">Видео</a>
-      <!-- <a href="about.html">О проекте</a> -->
+      <a href="about.html">О проекте</a>
       <a href="contacts.html">Контакты</a>
     </nav>
     <div class="nav-right">
+      <div class="nav-soc"><a class="soc-btn" href="https://t.me/+p8QO5yr2LLE3NTQy" target="_blank" rel="noopener" aria-label="Telegram SkillSpot" title="Мы в Telegram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21.5 3.6 2.9 10.8c-.9.4-.9 1.1-.2 1.3l4.8 1.5 1.8 5.6c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.3-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.2-.5-1.8-1.4-1.3zM9 13.3l9.6-6c.4-.3.8-.1.5.2l-7.8 7.2-.3 3.2z"/></svg></a><a class="soc-btn" href="https://m.vk.ru/skillspot" target="_blank" rel="noopener" aria-label="ВКонтакте SkillSpot" title="Мы ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.8 17.5c-6.1 0-9.6-4.2-9.8-11.2h3.1c.1 5.1 2.3 7.3 4.1 7.7V6.3h2.9v4.4c1.7-.2 3.6-2.2 4.2-4.4h2.9c-.5 2.7-2.5 4.7-3.9 5.5 1.4.7 3.7 2.4 4.5 5.7h-3.2c-.7-2.1-2.4-3.8-4.6-4v4z"/></svg></a></div>
       <button type="button" class="login" id="loginOpenBtn">Войти</button>
       <a href="catalog.html" class="btn btn-primary">Найти занятие</a>
       <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
@@ -654,8 +679,10 @@
     <a href="blog.html">Блог</a>
     <a href="app.html">Приложение</a>
     <a href="videos.html">Видео</a>
-    <!-- <a href="about.html">О проекте</a> -->
+    <a href="about.html">О проекте</a>
     <a href="contacts.html">Контакты</a>
+    <a href="https://t.me/+p8QO5yr2LLE3NTQy" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://m.vk.ru/skillspot" target="_blank" rel="noopener">ВКонтакте</a>
     <button type="button" class="login" id="loginOpenBtnMobile" style="text-align:left; background:none; border:none; cursor:pointer; padding:0;">Войти</button>
     <a href="catalog.html" class="btn btn-primary btn-sm" style="width:fit-content;">Найти занятие</a>
   </div>
@@ -761,6 +788,8 @@
       <div class="foot-col">
         <div class="logo" style="margin-bottom:10px;"><span class="dot"></span>SkillSpot</div>
         <p style="font-size:13.5px; color:var(--sub); max-width:220px;">Кружки, секции и репетиторы рядом с домом — поиск, запись и расписание в одном месте.</p>
+      <div class="foot-social"><a class="soc-btn" href="https://t.me/+p8QO5yr2LLE3NTQy" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21.5 3.6 2.9 10.8c-.9.4-.9 1.1-.2 1.3l4.8 1.5 1.8 5.6c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.3-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.2-.5-1.8-1.4-1.3zM9 13.3l9.6-6c.4-.3.8-.1.5.2l-7.8 7.2-.3 3.2z"/></svg></a><a class="soc-btn" href="https://m.vk.ru/skillspot" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.8 17.5c-6.1 0-9.6-4.2-9.8-11.2h3.1c.1 5.1 2.3 7.3 4.1 7.7V6.3h2.9v4.4c1.7-.2 3.6-2.2 4.2-4.4h2.9c-.5 2.7-2.5 4.7-3.9 5.5 1.4.7 3.7 2.4 4.5 5.7h-3.2c-.7-2.1-2.4-3.8-4.6-4v4z"/></svg></a></div>
+        <div class="foot-contacts"><a href="tel:+79959826937">+7 995 982-69-37</a><a href="mailto:makhoninaksu56@mail.ru">makhoninaksu56@mail.ru</a></div>
       </div>
       <div class="foot-col">
         <h4>Продукт</h4>
@@ -778,7 +807,7 @@
       </div>
       <div class="foot-col">
         <h4>Компания</h4>
-        <!-- <a href="about.html">О проекте</a> -->
+        <a href="about.html">О проекте</a>
         <button type="button" class="foot-link-btn" id="footContactBtn">Контакты</button>
         <button type="button" class="foot-link-btn" id="footSupportBtn">Поддержка</button>
       </div>
